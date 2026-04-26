@@ -1,0 +1,7 @@
+mss>=9.0.1
+opencv-python>=4.8.0
+numpy>=1.24.0
+requests>=2.31.0
+PyQt5>=5.15.9
+pystray>=0.19.5
+Pillow>=10.0.0

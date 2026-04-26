@@ -1,0 +1,9 @@
+build_r/
+build_s/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.local
+venv/
+*.spec
